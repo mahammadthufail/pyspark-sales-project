@@ -1,0 +1,10 @@
+order_id,product,category,quantity,price
+1,Shirt,Clothing,2,20
+2,Jeans,Clothing,1,40
+3,Keyboard,Electronics,1,50
+4,Mouse,Electronics,2,25
+5,Shirt,Clothing,1,20
+6,Monitor,Electronics,1,200
+7,Shoes,Footwear,1,60
+
+
